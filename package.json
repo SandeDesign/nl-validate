@@ -1,0 +1,21 @@
+{
+  "name": "nl-validate",
+  "version": "1.0.0",
+  "description": "Validation for Dutch business identifiers: IBAN, KvK, VAT number, postcode and BSN.",
+  "type": "module",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": ["dist"],
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "test": "vitest run",
+    "prepare": "tsc -p tsconfig.json"
+  },
+  "keywords": ["iban", "kvk", "btw", "vat", "postcode", "bsn", "netherlands", "validation"],
+  "author": "SandeDesign",
+  "license": "MIT",
+  "devDependencies": {
+    "typescript": "^5.9.3",
+    "vitest": "^3.2.7"
+  }
+}
